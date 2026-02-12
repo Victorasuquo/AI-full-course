@@ -1,1 +1,1 @@
-# Exercise: Class methods
+
